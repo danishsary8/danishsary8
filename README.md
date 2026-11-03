@@ -34,7 +34,7 @@ I'm a **Junior Developer** who turns real-world problems and business ideas into
 
 ### 🧠 Programming 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c++,java,python,dart" alt="Programming and Mobile" />
+  <img src="https://skillicons.dev/icons?i=cpp,c#,java,python,dart" alt="Programming and Mobile" />
 </p>
 
 ### 🧰 Tools & Platforms
