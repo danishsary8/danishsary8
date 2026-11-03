@@ -15,11 +15,7 @@
 
 ## 🙋‍♂️ About Me
 
-I'm a **Junior Full-stack Web Developer** and a 4th-year **Software Development** student at **Norton University**. I enjoy turning real-world problems and business ideas into reliable, working web apps, from planning the database and the screens to deploying the final product online.
-
-I recently completed a **Frontend Development internship at ETEC & KRU IT Solution**, and I'm now continuing there as a **Backend Development intern**, building REST APIs in a real team with Git, pull requests and shared API requirements. With my university team, I also built the **Diabetes Expert System**, which won **🏆 1st place at AI Expert System and Innovation 2026**.
-
-I care about secure, well-structured code (JWT, OTP verification, Google OAuth, role-based access) and interfaces that are simple to use. I learn fast, work well in a team, and I'm open to **Web Developer roles and internships**.
+I'm a **Junior Developer** who turns real-world problems and business ideas into reliable, working web apps, from planning the database and the screens to deploying the final product online.
 
 ---
 
@@ -27,37 +23,23 @@ I care about secure, well-structured code (JWT, OTP verification, Google OAuth, 
 
 ### 🌐 Frontend
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,ts,react" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,ts,react,typescript,flutter" alt="Frontend" />
 </p>
 
 ### ⚙️ Backend
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,flask" alt="Backend" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,flask,postgres,supabase,sqlite,oracle" alt="Backend" />
 </p>
 
-### 🗄️ Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite" alt="Databases" />
-</p>
 
-### 🧠 Programming & Mobile
+### 🧠 Programming 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,flutter,dart" alt="Programming and Mobile" />
+  <img src="https://skillicons.dev/icons?i=c++,java,python,dart" alt="Programming and Mobile" />
 </p>
 
 ### 🧰 Tools & Platforms
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma,vercel,netlify,cloudflare" alt="Tools and Platforms" />
-</p>
-
-### ➕ Also worked with
-<p align="left">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle">
-  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary">
-  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion">
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render">
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway">
 </p>
 
 ---
@@ -66,10 +48,10 @@ I care about secure, well-structured code (JWT, OTP verification, Google OAuth, 
 
 | Project | What it does | Tech | Links |
 |---|---|---|---|
-| 📚 **Bookly** | Complete e-commerce bookstore: cart, checkout, Bakong payments, order tracking, reviews, OTP & Google login, AI chatbot, Telegram bot and admin dashboard | Laravel · React · TypeScript · PostgreSQL | [Live](https://bookly-frontend-five.vercel.app/) · [Frontend](https://github.com/danishsary8/bookly_frontend) · [Backend](https://github.com/danishsary8/bookly_backend_v2) |
-| 🩺 **Diabetes Expert System** 🏆 | Bilingual (Khmer/English) early screening system with explainable, rule-based risk assessments, care plans and an AI chatbot. 1st place, 2026 | React · Flask · PostgreSQL · JWT · RBAC | [Repo](https://github.com/danishsary8/diabetes_expert_system) |
-| 🗓️ **Loomora** | Routine & habit planner with secure login, Google sign-in and email verification | React · Tailwind CSS · Framer Motion · Laravel · PostgreSQL | [Live](https://daycraft-vnid.onrender.com/) · [Frontend](https://github.com/danishsary8/Loomora_front) · [Backend](https://github.com/danishsary8/loomora_back) |
-| 🚦 **Driving Rules** | Offline Khmer/English app to prepare for Cambodia's driving theory exam, with road-sign lessons and practice tests | Flutter · Dart | [Live](https://drivingruletest.netlify.app/) · [Repo](https://github.com/danishsary8/driving-rules) |
+| **Bookly** | Complete e-commerce bookstore: cart, checkout, Bakong payments, order tracking, reviews, OTP & Google login, AI chatbot, Telegram bot and admin dashboard | Laravel · React · TypeScript · PostgreSQL | [Live](https://bookly-frontend-five.vercel.app/) · [Frontend](https://github.com/danishsary8/bookly_frontend) · [Backend](https://github.com/danishsary8/bookly_backend_v2) |
+|  **Diabetes Expert System**  | Bilingual (Khmer/English) early screening system with explainable, rule-based risk assessments, care plans and an AI chatbot. 1st place, 2026 | React · Flask · PostgreSQL · JWT · RBAC | [Repo](https://github.com/danishsary8/diabetes_expert_system) |
+| **Loomora** | Routine & habit planner with secure login, Google sign-in and email verification | React · Tailwind CSS · Framer Motion · Laravel · PostgreSQL | [Live](https://daycraft-vnid.onrender.com/) · [Frontend](https://github.com/danishsary8/Loomora_front) · [Backend](https://github.com/danishsary8/loomora_back) |
+| **Driving Rules** | Offline Khmer/English app to prepare for Cambodia's driving theory exam, with road-sign lessons and practice tests | Flutter · Dart | [Live](https://drivingruletest.netlify.app/) · [Repo](https://github.com/danishsary8/driving-rules) |
 
 ---
 
