@@ -44,17 +44,96 @@ I build full-stack web apps from idea to working software with **React**, **Lara
 
 ## 🚀 Projects
 
-Seven live projects. Full write-ups are on my [portfolio](https://sarydanish.vercel.app/).
+Seven live projects. Full write-ups on my [portfolio](https://sarydanish.vercel.app/).
 
-| Project | What it is | Built with | Links |
-| --- | --- | --- | --- |
-| 📚 **Bookly** | Bilingual (English/Khmer) online bookstore for Cambodia: OTP and Google login, cart, cash on delivery or KHQR payment, order tracking, help chatbot, order emails, Telegram alerts for staff, AI-powered search | React, TypeScript, Laravel, PostgreSQL, Tailwind CSS | [Live](https://booklykh.vercel.app/) · [Frontend](https://github.com/danishsary8/bookly_frontend) · [API](https://github.com/danishsary8/bookly_backend_v2) |
-| 🩺 **Diabetes Expert System** | Bilingual early-screening tool. A 59-rule engine explains each result, doctors send care plans, and a chat assistant answers questions. Team project (1st place); I added Google sign-in, UI work and tests | React, Flask, PostgreSQL, Tailwind CSS, JWT, RBAC | [Live](https://diabetes-expert-system-chi.vercel.app/) · [Code](https://github.com/danishsary8/diabetes_expert_system) |
-| 🏅 **Sport Heaven** | Phnom Penh sports shop for boots and jerseys with name and number printing. KHQR and card payments, pickup at three stores, order emails, Telegram updates, staff back office | React, TypeScript, Node.js, Express, PostgreSQL, Tailwind CSS | [Live](https://sportheaven.vercel.app/) · [Frontend](https://github.com/danishsary8/sport-heaven) · [API](https://github.com/danishsary8/sport-backend) |
-| ✅ **Loomora** | Day and focus planner (PWA) that works offline with no account: Today screen, focus timer, reminders, notes, weekly insights and an AI planning assistant | React, TypeScript, Tailwind CSS, Laravel, PostgreSQL | [Live](https://loomora-craft.vercel.app/) · [Frontend](https://github.com/danishsary8/Loomora_front) · [API](https://github.com/danishsary8/loomora_back) |
-| ⚽ **PitchKH** | Pitch booking inside Telegram. Book football, volleyball or tennis pitches at three Phnom Penh branches on a venue map with no account; the owner confirms in one tap | Next.js, React, TypeScript, Tailwind CSS, PostgreSQL | [Live](https://pitchkh.vercel.app/) · [Code](https://github.com/danishsary8/pitchkh) |
-| 🚗 **Driving Rules** | Offline, bilingual (Khmer/English) app for Cambodia's driving theory exam: lessons for all 249 questions, road-sign flashcards, timed practice exam, speed quiz, mistakes bank | Flutter, Dart, GetX, GetStorage | [Live](https://drivingruletest.netlify.app/) · [Code](https://github.com/danishsary8/driving-rules) |
-| 👟 **SILOU** | Fashion and streetwear shopping app for iOS, Android and web: browsing, search, virtual try-on, personalization, checkout, order tracking. Runs on demo data; backend planned | Flutter, Dart, GetX, GetStorage | [Demo](https://silou-fashion.netlify.app/) · [Code](https://github.com/danishsary8/siluo) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 Bookly
+
+Bilingual (English/Khmer) online bookstore for Cambodia. KHQR and cash-on-delivery checkout, OTP and Google login, order tracking, help chatbot and a staff back office.
+
+`React` `TypeScript` `Laravel` `PostgreSQL` `Tailwind`
+
+[**Live demo**](https://booklykh.vercel.app/) · [Frontend](https://github.com/danishsary8/bookly_frontend) · [API](https://github.com/danishsary8/bookly_backend_v2)
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 Diabetes Expert System
+
+Bilingual early-screening tool. A 59-rule engine explains each result and doctors send care plans. Team project, 1st place; I added Google sign-in, UI work and tests.
+
+`React` `Flask` `PostgreSQL` `JWT` `RBAC`
+
+[**Live demo**](https://diabetes-expert-system-chi.vercel.app/) · [Code](https://github.com/danishsary8/diabetes_expert_system)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏅 Sport Heaven
+
+Phnom Penh sports shop for boots and jerseys with name and number printing. KHQR and card payments, store pickup and a staff back office.
+
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL`
+
+[**Live demo**](https://sportheaven.vercel.app/) · [Frontend](https://github.com/danishsary8/sport-heaven) · [API](https://github.com/danishsary8/sport-backend)
+
+</td>
+<td width="50%" valign="top">
+
+### ✅ Loomora
+
+Offline-first day and focus planner (PWA). Today screen, focus timer, notes and weekly insights, with no account needed.
+
+`React` `TypeScript` `Laravel` `PostgreSQL` `Tailwind`
+
+[**Live demo**](https://loomora-craft.vercel.app/) · [Frontend](https://github.com/danishsary8/Loomora_front) · [API](https://github.com/danishsary8/loomora_back)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚽ PitchKH
+
+Pitch booking inside Telegram for football, volleyball and tennis at three Phnom Penh branches. No sign-up; the owner confirms in one tap.
+
+`Next.js` `TypeScript` `PostgreSQL` `Tailwind`
+
+[**Live demo**](https://pitchkh.vercel.app/) · [Code](https://github.com/danishsary8/pitchkh)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚗 Driving Rules
+
+Offline Khmer/English app for Cambodia's driving theory exam: all 249 questions, road-sign flashcards, timed practice exam and a mistakes bank.
+
+`Flutter` `Dart` `GetX`
+
+[**Live demo**](https://drivingruletest.netlify.app/) · [Code](https://github.com/danishsary8/driving-rules)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 👟 SILOU
+
+Fashion and streetwear shopping app for iOS, Android and web with virtual try-on and checkout. Runs on demo data; backend planned.
+
+`Flutter` `Dart` `GetX`
+
+[**Demo**](https://silou-fashion.netlify.app/) · [Code](https://github.com/danishsary8/siluo)
+
+</td>
+<td></td>
+</tr>
+</table>
 
 ## 🤝 Let's connect
 
