@@ -8,7 +8,7 @@ I build full-stack web apps from idea to working software with **React**, **Lara
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-sarydanish.vercel.app-0A7B5B?style=for-the-badge&logo=vercel&logoColor=white)](https://sarydanish.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sarydanish-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarydanish/)
-[![Email](https://img.shields.io/badge/Email-danishsary4%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danishsary4@gmail.com)
+[![Email](https://img.shields.io/badge/Email-danishsary3%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danishsary3@gmail.com)
 [![Telegram](https://img.shields.io/badge/Telegram-@sarydanish-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sarydanish)
 
 </div>
@@ -60,7 +60,7 @@ Seven live projects. Full write-ups are on my [portfolio](https://sarydanish.ver
 
 I'm open to junior web developer roles and internships in Phnom Penh.
 
-- 📧 [danishsary4@gmail.com](mailto:danishsary4@gmail.com)
+- 📧 [danishsary3@gmail.com](mailto:danishsary3@gmail.com)
 - 📱 087 680 999 · Telegram [@sarydanish](https://t.me/sarydanish)
 - 💼 [LinkedIn](https://www.linkedin.com/in/sarydanish/)
 - 🌐 [sarydanish.vercel.app](https://sarydanish.vercel.app/)
